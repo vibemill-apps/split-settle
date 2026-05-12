@@ -40,3 +40,4 @@ export const sampleExpenses: Expense[] = [
     date: "2025-01-12",
   },
 ];
+// adjust
